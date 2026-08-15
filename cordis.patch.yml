@@ -1,0 +1,10 @@
+# The dsh-tool-doc bundle patch: one insert over the profile's existing
+# layers, mounting the document tool suite (read_document, create_document,
+# edit_document) on the shared tools registry. Users install it with
+#   dsh plugin --profile <name> add @deepseek-ai/dsh-tool-doc
+# (or a local path / git URL while iterating). Address the row as `tool-doc`
+# from the profile's own cordis.patch.yml to configure or disable it.
+
+- insert:
+    - id: tool-doc
+      name: '@deepseek-ai/dsh-tool-doc'
